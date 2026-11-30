@@ -1,0 +1,17 @@
+# Avalara.SDK.Model.CrossBorder.V1.Problem
+RFC 9457 problem details, returned by every endpoint on every error status.
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Type** | **string** |  | 
+**Title** | **string** |  | 
+**Status** | **int** |  | 
+**Detail** | **string** |  | [optional] 
+**Instance** | **string** |  | [optional] 
+**Code** | **string** | Stable, machine-readable, and safe to branch on. New codes may be added over time, so handle an unrecognised &#x60;code&#x60; by its HTTP &#x60;status&#x60;.  | Code | Status | Number | Meaning | |- --|- --|- --|- --| | &#x60;invalidRequest&#x60; | 400 | 3070 | Malformed JSON, a schema violation, or a non-blank &#x60;destinationRegion&#x60; for a destination other than &#x60;US&#x60;/&#x60;CA&#x60; | | &#x60;missingCommodity&#x60; | 400 | 3005 | &#x60;commodity&#x60; or &#x60;commodity.title&#x60; absent | | &#x60;missingParty&#x60; | 400 | 3005 | No party supplied, or a party missing &#x60;name&#x60;/&#x60;partyType&#x60; | | &#x60;destinationRegionRequired&#x60; | 400 | 3005 | Absent or blank for a &#x60;US&#x60; or &#x60;CA&#x60; destination | | &#x60;invalidDestinationRegion&#x60; | 400 | 3070 | For a &#x60;US&#x60; or &#x60;CA&#x60; destination, a region that is not one of that country&#39;s codes (&#x60;NY&#x60; with &#x60;CA&#x60;, &#x60;CA-ON&#x60;) | | &#x60;unauthorized&#x60; | 401 | 3034 | Missing, expired, or invalid credentials | | &#x60;forbidden&#x60; | 403 | 3031 | Credentials valid but the account is not authorized for this operation | | &#x60;notFound&#x60; | 404 | 3070 | No endpoint is published at the path | | &#x60;methodNotAllowed&#x60; | 405 | 3070 | The path does not offer the method; &#x60;Allow&#x60; lists what it does | | &#x60;notAcceptable&#x60; | 406 | 3070 | &#x60;Accept&#x60; does not allow &#x60;application/json&#x60; | | &#x60;unsupportedMediaType&#x60; | 415 | 3070 | &#x60;Content-Type&#x60; is not &#x60;application/json&#x60; | | &#x60;insufficientDetail&#x60; | 422 | 3106 | Input understood but too thin to produce a result | | &#x60;unknownCountry&#x60; | 422 | 3107 | Destination country not supported — the same code on every endpoint | | &#x60;unknownHsCode&#x60; | 422 | 3102 | Code absent from the destination schedule | | &#x60;unsupportedRoute&#x60; | 422 | 3104 | The source cannot answer for this trade lane or code | | &#x60;unclassifiableCommodity&#x60; | 422 | 3106 | The classifier declined to place the product — &#x60;mode: enhanced&#x60; on &#x60;/hs-classifications&#x60;, or a &#x60;/calculations&#x60; line without &#x60;hsCode&#x60;. Never returned for &#x60;mode: fast&#x60; | | &#x60;rateLimited&#x60; | 429 | 3004 | Quota exceeded | | &#x60;internalError&#x60; | 500 | 3050 | Unexpected server-side failure | | &#x60;sourceUnavailable&#x60; | 503 | 3209 | A required data source was temporarily unavailable |  | 
+**Number** | **int** | A four-digit Avalara error number, fixed for each &#x60;code&#x60;. Quote it with &#x60;X-Correlation-ID&#x60; in support requests. Several codes share a number — for example &#x60;missingCommodity&#x60;, &#x60;missingParty&#x60; and &#x60;destinationRegionRequired&#x60; are all &#x60;3005&#x60; — so branch on &#x60;code&#x60;, not &#x60;number&#x60;.  | 
+
+[[Back to Model list]](../../../README.md#documentation-for-models) [[Back to API list]](../../../README.md#documentation-for-api-endpoints) [[Back to README]](../../../README.md)
+

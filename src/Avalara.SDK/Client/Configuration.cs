@@ -71,6 +71,10 @@ namespace Avalara.SDK.Client
         /// </summary>
         A1099 = 1,
         /// <summary>
+        /// Represents the Cross-Border Trade service
+        /// </summary>
+        CrossBorder = 2,
+        /// <summary>
         /// Represents when no microservice is specified
         /// </summary>
         None = 99,
@@ -116,6 +120,22 @@ namespace Avalara.SDK.Client
         /// Official URL of AvaTax (Production)
         /// </summary>
         private static readonly string TRACK1099_SERVICE_PRD_URL = "https://api.avalara.com/avalara1099";
+        /// <summary>
+        /// Official URL of Cross-Border Trade (Dev)
+        /// </summary>
+        private static readonly string CROSSBORDER_SERVICE_DEV_URL = "https://trade.api.dev.avalara.io";
+        /// <summary>
+        /// Official URL of Cross-Border Trade (QA)
+        /// </summary>
+        private static readonly string CROSSBORDER_SERVICE_QA_URL = "https://trade.api.qa.avalara.io";
+        /// <summary>
+        /// Official URL of Cross-Border Trade (Sandbox)
+        /// </summary>
+        private static readonly string CROSSBORDER_SERVICE_SBX_URL = "https://trade.api.sbx.avalara.com";
+        /// <summary>
+        /// Official URL of Cross-Border Trade (Production)
+        /// </summary>
+        private static readonly string CROSSBORDER_SERVICE_PRD_URL = "https://trade.api.avalara.com";
         /// <summary>
         /// Official OIDC disdcovery document URL of Sandbox Avalara identity Server 
         /// </summary>
@@ -232,6 +252,16 @@ namespace Avalara.SDK.Client
                         AvalaraEnvironment.QA => TRACK1099_SERVICE_QA_URL,
                         AvalaraEnvironment.Sandbox => TRACK1099_SERVICE_SBX_URL,
                         AvalaraEnvironment.DEV => TRACK1099_SERVICE_DEV_URL,
+                        AvalaraEnvironment.Test => TestBasePath,
+                        _ => throw new ApiException(500, "Invalid Environment"),
+                    };
+                case AvalaraMicroservice.CrossBorder:
+                    return this.Environment switch
+                    {
+                        AvalaraEnvironment.Production => CROSSBORDER_SERVICE_PRD_URL,
+                        AvalaraEnvironment.QA => CROSSBORDER_SERVICE_QA_URL,
+                        AvalaraEnvironment.Sandbox => CROSSBORDER_SERVICE_SBX_URL,
+                        AvalaraEnvironment.DEV => CROSSBORDER_SERVICE_DEV_URL,
                         AvalaraEnvironment.Test => TestBasePath,
                         _ => throw new ApiException(500, "Invalid Environment"),
                     };

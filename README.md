@@ -117,43 +117,20 @@ Class | Method | HTTP request | Description
 *TradingPartnersApi* | [**SearchParticipants**](docs/EInvoicing/V1/TradingPartnersApi.md#searchparticipants) | **GET** /trading-partners | Returns a list of participants matching the input query.
 *TradingPartnersApi* | [**UpdateTradingPartner**](docs/EInvoicing/V1/TradingPartnersApi.md#updatetradingpartner) | **PUT** /trading-partners/{id} | Updates a trading partner using ID.
 
-<a name="documentation-for-A1099-V2-api-endpoints"></a>
-### A1099 V2 API Documentation
+<a name="documentation-for-CrossBorder-V1-api-endpoints"></a>
+### CrossBorder V1 API Documentation
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------
-*CompaniesW9Api* | [**CreateCompany**](docs/A1099/V2/CompaniesW9Api.md#createcompany) | **POST** /w9/companies | Create a company
-*CompaniesW9Api* | [**DeleteCompany**](docs/A1099/V2/CompaniesW9Api.md#deletecompany) | **DELETE** /w9/companies/{id} | Delete a company
-*CompaniesW9Api* | [**GetCompanies**](docs/A1099/V2/CompaniesW9Api.md#getcompanies) | **GET** /w9/companies | List companies
-*CompaniesW9Api* | [**GetCompany**](docs/A1099/V2/CompaniesW9Api.md#getcompany) | **GET** /w9/companies/{id} | Retrieve a company
-*CompaniesW9Api* | [**UpdateCompany**](docs/A1099/V2/CompaniesW9Api.md#updatecompany) | **PUT** /w9/companies/{id} | Update a company
-*Forms1099Api* | [**BulkUpsert1099Forms**](docs/A1099/V2/Forms1099Api.md#bulkupsert1099forms) | **POST** /1099/forms/$bulk-upsert | Create or update multiple 1099/1095/W2/1042S forms
-*Forms1099Api* | [**Create1099Form**](docs/A1099/V2/Forms1099Api.md#create1099form) | **POST** /1099/forms | Create a 1099/1095/W2/1042S form
-*Forms1099Api* | [**Delete1099Form**](docs/A1099/V2/Forms1099Api.md#delete1099form) | **DELETE** /1099/forms/{id} | Delete a 1099/1095/W2/1042S form
-*Forms1099Api* | [**Get1099Form**](docs/A1099/V2/Forms1099Api.md#get1099form) | **GET** /1099/forms/{id} | Retrieve a 1099/1095/W2/1042S form
-*Forms1099Api* | [**Get1099FormPdf**](docs/A1099/V2/Forms1099Api.md#get1099formpdf) | **GET** /1099/forms/{id}/pdf | Retrieve the PDF file for a 1099/1095/W2/1042S form
-*Forms1099Api* | [**List1099Forms**](docs/A1099/V2/Forms1099Api.md#list1099forms) | **GET** /1099/forms | List 1099/1095/W2/1042S forms
-*Forms1099Api* | [**Update1099Form**](docs/A1099/V2/Forms1099Api.md#update1099form) | **PUT** /1099/forms/{id} | Update a 1099/1095/W2/1042S form
-*FormsW9Api* | [**CreateAndSendW9FormEmail**](docs/A1099/V2/FormsW9Api.md#createandsendw9formemail) | **POST** /w9/forms/$create-and-send-email | Create a minimal W9/W4/W8 form and sends the e-mail request
-*FormsW9Api* | [**CreateW9Form**](docs/A1099/V2/FormsW9Api.md#createw9form) | **POST** /w9/forms | Create a W9/W4/W8 form
-*FormsW9Api* | [**DeleteW9Form**](docs/A1099/V2/FormsW9Api.md#deletew9form) | **DELETE** /w9/forms/{id} | Delete a W9/W4/W8 form
-*FormsW9Api* | [**GetW9Form**](docs/A1099/V2/FormsW9Api.md#getw9form) | **GET** /w9/forms/{id} | Retrieve a W9/W4/W8 form
-*FormsW9Api* | [**GetW9FormPdf**](docs/A1099/V2/FormsW9Api.md#getw9formpdf) | **GET** /w9/forms/{id}/pdf | Download the PDF for a W9/W4/W8 form.
-*FormsW9Api* | [**ListW9Forms**](docs/A1099/V2/FormsW9Api.md#listw9forms) | **GET** /w9/forms | List W9/W4/W8 forms
-*FormsW9Api* | [**SendW9FormEmail**](docs/A1099/V2/FormsW9Api.md#sendw9formemail) | **POST** /w9/forms/{id}/$send-email | Send an email to the vendor/payee requesting they fill out a W9/W4/W8 form
-*FormsW9Api* | [**UpdateW9Form**](docs/A1099/V2/FormsW9Api.md#updatew9form) | **PUT** /w9/forms/{id} | Update a W9/W4/W8 form
-*FormsW9Api* | [**UploadW9Files**](docs/A1099/V2/FormsW9Api.md#uploadw9files) | **POST** /w9/forms/{id}/attachment | Replace the PDF file for a W9/W4/W8 form
-*Issuers1099Api* | [**CreateIssuer**](docs/A1099/V2/Issuers1099Api.md#createissuer) | **POST** /1099/issuers | Create an issuer
-*Issuers1099Api* | [**DeleteIssuer**](docs/A1099/V2/Issuers1099Api.md#deleteissuer) | **DELETE** /1099/issuers/{id} | Delete an issuer
-*Issuers1099Api* | [**GetIssuer**](docs/A1099/V2/Issuers1099Api.md#getissuer) | **GET** /1099/issuers/{id} | Retrieve an issuer
-*Issuers1099Api* | [**GetIssuers**](docs/A1099/V2/Issuers1099Api.md#getissuers) | **GET** /1099/issuers | List issuers
-*Issuers1099Api* | [**ResubmitRejectedForms**](docs/A1099/V2/Issuers1099Api.md#resubmitrejectedforms) | **POST** /1099/issuers/{issuerId}/$resubmit-rejected-forms | Request a replacement submission for an issuer's rejected forms
-*Issuers1099Api* | [**UpdateIssuer**](docs/A1099/V2/Issuers1099Api.md#updateissuer) | **PUT** /1099/issuers/{id} | Update an issuer
-*JobsApi* | [**GetJob**](docs/A1099/V2/JobsApi.md#getjob) | **GET** /jobs/{id} | Retrieves information about the job
-*TINMatchesApi* | [**GetBulkTinMatch**](docs/A1099/V2/TINMatchesApi.md#getbulktinmatch) | **GET** /tin-matches/$bulk/{id} | Get bulk TIN match details
-*TINMatchesApi* | [**GetBulkTinMatchResults**](docs/A1099/V2/TINMatchesApi.md#getbulktinmatchresults) | **GET** /tin-matches/$bulk/{id}/results | List bulk TIN match results
-*TINMatchesApi* | [**PerformRealTimeTinMatch**](docs/A1099/V2/TINMatchesApi.md#performrealtimetinmatch) | **POST** /tin-matches/$real-time | Perform real time TIN Match
-*TINMatchesApi* | [**SubmitBulkTinMatch**](docs/A1099/V2/TINMatchesApi.md#submitbulktinmatch) | **POST** /tin-matches/$bulk | Submit bulk TIN match
+*CountryOfOriginApi* | [**PredictCountryOfOrigin**](docs/CrossBorder/V1/CountryOfOriginApi.md#predictcountryoforigin) | **POST** /api/v1/trade/coo-predictions | Predict the likely country of origin for a product
+*DescriptionsApi* | [**EnhanceDescription**](docs/CrossBorder/V1/DescriptionsApi.md#enhancedescription) | **POST** /api/v1/trade/descriptions | Enhance a plain product description into a customs-ready one
+*DutiesAndTaxesApi* | [**CalculateLandedCost**](docs/CrossBorder/V1/DutiesAndTaxesApi.md#calculatelandedcost) | **POST** /api/v1/trade/calculations | Calculate duty, tax, and fees
+*HSClassificationApi* | [**ClassifyProduct**](docs/CrossBorder/V1/HSClassificationApi.md#classifyproduct) | **POST** /api/v1/trade/hs-classifications | Classify a product description to an HS code
+*PriceEstimatesApi* | [**PredictPrice**](docs/CrossBorder/V1/PriceEstimatesApi.md#predictprice) | **POST** /api/v1/trade/price-predictions | Estimate a market price range for a product
+*RestrictionsApi* | [**CheckRestrictions**](docs/CrossBorder/V1/RestrictionsApi.md#checkrestrictions) | **POST** /api/v1/trade/restrictions | Check import prohibitions, licences, and quotas
+*ScreeningsApi* | [**ScreenParties**](docs/CrossBorder/V1/ScreeningsApi.md#screenparties) | **POST** /api/v1/trade/screenings | Screen one or more parties against denied and restricted party lists
+*TariffSearchApi* | [**SearchTariffs**](docs/CrossBorder/V1/TariffSearchApi.md#searchtariffs) | **POST** /api/v1/trade/tariff-search | Get a product's duty rates, restrictions and trade-remedy orders by effective date
+*WeightEstimatesApi* | [**PredictWeight**](docs/CrossBorder/V1/WeightEstimatesApi.md#predictweight) | **POST** /api/v1/trade/weight-predictions | Estimate a weight range for a product
 
 <a name="documentation-for-models"></a>
 ## Documentation for Models
@@ -246,91 +223,51 @@ Class | Method | HTTP request | Description
  - [Model.EInvoicing.V1.WorkflowIds](docs/EInvoicing/V1/WorkflowIds.md)
 
 
-<a name="documentation-for-A1099-V2-models"></a>
-### A1099 V2 Model Documentation
+<a name="documentation-for-CrossBorder-V1-models"></a>
+### CrossBorder V1 Model Documentation
 
- - [Model.A1099.V2.BulkTinMatchAcceptedResponse](docs/A1099/V2/BulkTinMatchAcceptedResponse.md)
- - [Model.A1099.V2.BulkTinMatchIrsResponse](docs/A1099/V2/BulkTinMatchIrsResponse.md)
- - [Model.A1099.V2.BulkTinMatchRequest](docs/A1099/V2/BulkTinMatchRequest.md)
- - [Model.A1099.V2.BulkTinMatchRequestItem](docs/A1099/V2/BulkTinMatchRequestItem.md)
- - [Model.A1099.V2.BulkTinMatchResponse](docs/A1099/V2/BulkTinMatchResponse.md)
- - [Model.A1099.V2.BulkTinMatchResultItemResponse](docs/A1099/V2/BulkTinMatchResultItemResponse.md)
- - [Model.A1099.V2.CompanyRequest](docs/A1099/V2/CompanyRequest.md)
- - [Model.A1099.V2.CompanyResponse](docs/A1099/V2/CompanyResponse.md)
- - [Model.A1099.V2.CoveredIndividual](docs/A1099/V2/CoveredIndividual.md)
- - [Model.A1099.V2.CreateAndSendW9FormEmailRequest](docs/A1099/V2/CreateAndSendW9FormEmailRequest.md)
- - [Model.A1099.V2.CreateW9Form201Response](docs/A1099/V2/CreateW9Form201Response.md)
- - [Model.A1099.V2.CreateW9FormRequest](docs/A1099/V2/CreateW9FormRequest.md)
- - [Model.A1099.V2.EntryStatusResponse](docs/A1099/V2/EntryStatusResponse.md)
- - [Model.A1099.V2.ErrorResponse](docs/A1099/V2/ErrorResponse.md)
- - [Model.A1099.V2.ErrorResponseItem](docs/A1099/V2/ErrorResponseItem.md)
- - [Model.A1099.V2.FederalEfileError](docs/A1099/V2/FederalEfileError.md)
- - [Model.A1099.V2.FederalEfileErrorResponse](docs/A1099/V2/FederalEfileErrorResponse.md)
- - [Model.A1099.V2.FederalEfileStatusDetail](docs/A1099/V2/FederalEfileStatusDetail.md)
- - [Model.A1099.V2.Form1042S](docs/A1099/V2/Form1042S.md)
- - [Model.A1099.V2.Form1095B](docs/A1099/V2/Form1095B.md)
- - [Model.A1099.V2.Form1095C](docs/A1099/V2/Form1095C.md)
- - [Model.A1099.V2.Form1098](docs/A1099/V2/Form1098.md)
- - [Model.A1099.V2.Form1098E](docs/A1099/V2/Form1098E.md)
- - [Model.A1099.V2.Form1098T](docs/A1099/V2/Form1098T.md)
- - [Model.A1099.V2.Form1099B](docs/A1099/V2/Form1099B.md)
- - [Model.A1099.V2.Form1099Base](docs/A1099/V2/Form1099Base.md)
- - [Model.A1099.V2.Form1099C](docs/A1099/V2/Form1099C.md)
- - [Model.A1099.V2.Form1099Div](docs/A1099/V2/Form1099Div.md)
- - [Model.A1099.V2.Form1099G](docs/A1099/V2/Form1099G.md)
- - [Model.A1099.V2.Form1099Int](docs/A1099/V2/Form1099Int.md)
- - [Model.A1099.V2.Form1099K](docs/A1099/V2/Form1099K.md)
- - [Model.A1099.V2.Form1099ListRequest](docs/A1099/V2/Form1099ListRequest.md)
- - [Model.A1099.V2.Form1099Misc](docs/A1099/V2/Form1099Misc.md)
- - [Model.A1099.V2.Form1099Nec](docs/A1099/V2/Form1099Nec.md)
- - [Model.A1099.V2.Form1099Patr](docs/A1099/V2/Form1099Patr.md)
- - [Model.A1099.V2.Form1099R](docs/A1099/V2/Form1099R.md)
- - [Model.A1099.V2.Form1099S](docs/A1099/V2/Form1099S.md)
- - [Model.A1099.V2.Form1099Sa](docs/A1099/V2/Form1099Sa.md)
- - [Model.A1099.V2.Form1099StatusDetail](docs/A1099/V2/Form1099StatusDetail.md)
- - [Model.A1099.V2.Form1099W2](docs/A1099/V2/Form1099W2.md)
- - [Model.A1099.V2.Form5498](docs/A1099/V2/Form5498.md)
- - [Model.A1099.V2.FormW2G](docs/A1099/V2/FormW2G.md)
- - [Model.A1099.V2.Get1099Form200Response](docs/A1099/V2/Get1099Form200Response.md)
- - [Model.A1099.V2.IntermediaryOrFlowThrough](docs/A1099/V2/IntermediaryOrFlowThrough.md)
- - [Model.A1099.V2.IrisFormBase](docs/A1099/V2/IrisFormBase.md)
- - [Model.A1099.V2.IrsResponse](docs/A1099/V2/IrsResponse.md)
- - [Model.A1099.V2.IssuerRequest](docs/A1099/V2/IssuerRequest.md)
- - [Model.A1099.V2.IssuerResponse](docs/A1099/V2/IssuerResponse.md)
- - [Model.A1099.V2.IssuerWriteResponse](docs/A1099/V2/IssuerWriteResponse.md)
- - [Model.A1099.V2.JobResponse](docs/A1099/V2/JobResponse.md)
- - [Model.A1099.V2.OfferAndCoverage](docs/A1099/V2/OfferAndCoverage.md)
- - [Model.A1099.V2.PaginatedQueryResultModelBulkTinMatchResultItemResponse](docs/A1099/V2/PaginatedQueryResultModelBulkTinMatchResultItemResponse.md)
- - [Model.A1099.V2.PaginatedQueryResultModelCompanyResponse](docs/A1099/V2/PaginatedQueryResultModelCompanyResponse.md)
- - [Model.A1099.V2.PaginatedQueryResultModelForm1099Base](docs/A1099/V2/PaginatedQueryResultModelForm1099Base.md)
- - [Model.A1099.V2.PaginatedQueryResultModelIssuerResponse](docs/A1099/V2/PaginatedQueryResultModelIssuerResponse.md)
- - [Model.A1099.V2.PaginatedQueryResultModelW9FormBaseResponse](docs/A1099/V2/PaginatedQueryResultModelW9FormBaseResponse.md)
- - [Model.A1099.V2.PrimaryWithholdingAgent](docs/A1099/V2/PrimaryWithholdingAgent.md)
- - [Model.A1099.V2.RealTimeTinMatchIrsResponse](docs/A1099/V2/RealTimeTinMatchIrsResponse.md)
- - [Model.A1099.V2.RealTimeTinMatchRequest](docs/A1099/V2/RealTimeTinMatchRequest.md)
- - [Model.A1099.V2.RealTimeTinMatchResponse](docs/A1099/V2/RealTimeTinMatchResponse.md)
- - [Model.A1099.V2.ResubmitRejectedFormsResponse](docs/A1099/V2/ResubmitRejectedFormsResponse.md)
- - [Model.A1099.V2.StateAndLocalWithholding](docs/A1099/V2/StateAndLocalWithholding.md)
- - [Model.A1099.V2.StateEfileStatusDetail](docs/A1099/V2/StateEfileStatusDetail.md)
- - [Model.A1099.V2.SubstantialUsOwnerRequest](docs/A1099/V2/SubstantialUsOwnerRequest.md)
- - [Model.A1099.V2.SubstantialUsOwnerResponse](docs/A1099/V2/SubstantialUsOwnerResponse.md)
- - [Model.A1099.V2.TinMatchStatusResponse](docs/A1099/V2/TinMatchStatusResponse.md)
- - [Model.A1099.V2.ValidationError](docs/A1099/V2/ValidationError.md)
- - [Model.A1099.V2.W4FormMinimalRequest](docs/A1099/V2/W4FormMinimalRequest.md)
- - [Model.A1099.V2.W4FormRequest](docs/A1099/V2/W4FormRequest.md)
- - [Model.A1099.V2.W4FormResponse](docs/A1099/V2/W4FormResponse.md)
- - [Model.A1099.V2.W8BenEFormMinimalRequest](docs/A1099/V2/W8BenEFormMinimalRequest.md)
- - [Model.A1099.V2.W8BenEFormRequest](docs/A1099/V2/W8BenEFormRequest.md)
- - [Model.A1099.V2.W8BenEFormResponse](docs/A1099/V2/W8BenEFormResponse.md)
- - [Model.A1099.V2.W8BenFormMinimalRequest](docs/A1099/V2/W8BenFormMinimalRequest.md)
- - [Model.A1099.V2.W8BenFormRequest](docs/A1099/V2/W8BenFormRequest.md)
- - [Model.A1099.V2.W8BenFormResponse](docs/A1099/V2/W8BenFormResponse.md)
- - [Model.A1099.V2.W8ImyFormMinimalRequest](docs/A1099/V2/W8ImyFormMinimalRequest.md)
- - [Model.A1099.V2.W8ImyFormRequest](docs/A1099/V2/W8ImyFormRequest.md)
- - [Model.A1099.V2.W8ImyFormResponse](docs/A1099/V2/W8ImyFormResponse.md)
- - [Model.A1099.V2.W9FormBaseMinimalRequest](docs/A1099/V2/W9FormBaseMinimalRequest.md)
- - [Model.A1099.V2.W9FormBaseRequest](docs/A1099/V2/W9FormBaseRequest.md)
- - [Model.A1099.V2.W9FormBaseResponse](docs/A1099/V2/W9FormBaseResponse.md)
- - [Model.A1099.V2.W9FormMinimalRequest](docs/A1099/V2/W9FormMinimalRequest.md)
- - [Model.A1099.V2.W9FormRequest](docs/A1099/V2/W9FormRequest.md)
- - [Model.A1099.V2.W9FormResponse](docs/A1099/V2/W9FormResponse.md)
+ - [Model.CrossBorder.V1.CalculationRequest](docs/CrossBorder/V1/CalculationRequest.md)
+ - [Model.CrossBorder.V1.CalculationRequestItem](docs/CrossBorder/V1/CalculationRequestItem.md)
+ - [Model.CrossBorder.V1.CalculationResponse](docs/CrossBorder/V1/CalculationResponse.md)
+ - [Model.CrossBorder.V1.CalculationResponseItem](docs/CrossBorder/V1/CalculationResponseItem.md)
+ - [Model.CrossBorder.V1.ClassificationPrediction](docs/CrossBorder/V1/ClassificationPrediction.md)
+ - [Model.CrossBorder.V1.ClassificationRequest](docs/CrossBorder/V1/ClassificationRequest.md)
+ - [Model.CrossBorder.V1.ClassificationResponse](docs/CrossBorder/V1/ClassificationResponse.md)
+ - [Model.CrossBorder.V1.Commodity](docs/CrossBorder/V1/Commodity.md)
+ - [Model.CrossBorder.V1.CooPrediction](docs/CrossBorder/V1/CooPrediction.md)
+ - [Model.CrossBorder.V1.CooPredictionRequest](docs/CrossBorder/V1/CooPredictionRequest.md)
+ - [Model.CrossBorder.V1.CooPredictionResponse](docs/CrossBorder/V1/CooPredictionResponse.md)
+ - [Model.CrossBorder.V1.CostComponent](docs/CrossBorder/V1/CostComponent.md)
+ - [Model.CrossBorder.V1.DescriptionEnhanceRequest](docs/CrossBorder/V1/DescriptionEnhanceRequest.md)
+ - [Model.CrossBorder.V1.DescriptionEnhanceResponse](docs/CrossBorder/V1/DescriptionEnhanceResponse.md)
+ - [Model.CrossBorder.V1.PricePredictionRequest](docs/CrossBorder/V1/PricePredictionRequest.md)
+ - [Model.CrossBorder.V1.PricePredictionResponse](docs/CrossBorder/V1/PricePredictionResponse.md)
+ - [Model.CrossBorder.V1.PriceRange](docs/CrossBorder/V1/PriceRange.md)
+ - [Model.CrossBorder.V1.Problem](docs/CrossBorder/V1/Problem.md)
+ - [Model.CrossBorder.V1.RegionCode](docs/CrossBorder/V1/RegionCode.md)
+ - [Model.CrossBorder.V1.Restriction](docs/CrossBorder/V1/Restriction.md)
+ - [Model.CrossBorder.V1.RestrictionRequest](docs/CrossBorder/V1/RestrictionRequest.md)
+ - [Model.CrossBorder.V1.RestrictionResponse](docs/CrossBorder/V1/RestrictionResponse.md)
+ - [Model.CrossBorder.V1.ScreeningAddress](docs/CrossBorder/V1/ScreeningAddress.md)
+ - [Model.CrossBorder.V1.ScreeningDecision](docs/CrossBorder/V1/ScreeningDecision.md)
+ - [Model.CrossBorder.V1.ScreeningMatch](docs/CrossBorder/V1/ScreeningMatch.md)
+ - [Model.CrossBorder.V1.ScreeningParty](docs/CrossBorder/V1/ScreeningParty.md)
+ - [Model.CrossBorder.V1.ScreeningRequest](docs/CrossBorder/V1/ScreeningRequest.md)
+ - [Model.CrossBorder.V1.ScreeningResponse](docs/CrossBorder/V1/ScreeningResponse.md)
+ - [Model.CrossBorder.V1.ScreeningResult](docs/CrossBorder/V1/ScreeningResult.md)
+ - [Model.CrossBorder.V1.TariffSearchCvdAdd](docs/CrossBorder/V1/TariffSearchCvdAdd.md)
+ - [Model.CrossBorder.V1.TariffSearchDuty](docs/CrossBorder/V1/TariffSearchDuty.md)
+ - [Model.CrossBorder.V1.TariffSearchExemption](docs/CrossBorder/V1/TariffSearchExemption.md)
+ - [Model.CrossBorder.V1.TariffSearchFtaRate](docs/CrossBorder/V1/TariffSearchFtaRate.md)
+ - [Model.CrossBorder.V1.TariffSearchPunitiveRate](docs/CrossBorder/V1/TariffSearchPunitiveRate.md)
+ - [Model.CrossBorder.V1.TariffSearchPunitiveRelief](docs/CrossBorder/V1/TariffSearchPunitiveRelief.md)
+ - [Model.CrossBorder.V1.TariffSearchRate](docs/CrossBorder/V1/TariffSearchRate.md)
+ - [Model.CrossBorder.V1.TariffSearchRequest](docs/CrossBorder/V1/TariffSearchRequest.md)
+ - [Model.CrossBorder.V1.TariffSearchRestriction](docs/CrossBorder/V1/TariffSearchRestriction.md)
+ - [Model.CrossBorder.V1.TariffSearchSection232Material](docs/CrossBorder/V1/TariffSearchSection232Material.md)
+ - [Model.CrossBorder.V1.TariffSearchSection232Parameters](docs/CrossBorder/V1/TariffSearchSection232Parameters.md)
+ - [Model.CrossBorder.V1.TariffSnapshot](docs/CrossBorder/V1/TariffSnapshot.md)
+ - [Model.CrossBorder.V1.Weight](docs/CrossBorder/V1/Weight.md)
+ - [Model.CrossBorder.V1.WeightPredictionRequest](docs/CrossBorder/V1/WeightPredictionRequest.md)
+ - [Model.CrossBorder.V1.WeightPredictionResponse](docs/CrossBorder/V1/WeightPredictionResponse.md)
+ - [Model.CrossBorder.V1.WeightRange](docs/CrossBorder/V1/WeightRange.md)

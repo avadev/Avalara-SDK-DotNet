@@ -1,0 +1,11 @@
+# Avalara.SDK.Model.CrossBorder.V1.RestrictionResponse
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**MatchedHsCode** | **string** | A tariff code or any leading part of one, from a 2-digit chapter upwards. Accepted on restriction checks only.  Control lists are published at whatever level the control applies to — chapter &#x60;93&#x60; covers arms, heading &#x60;3604&#x60; covers fireworks — and matching runs against the full code and then each shorter prefix of it. So a chapter or a heading is a question worth asking here, not a truncated code.  &#x60;/calculations&#x60; does not accept these: pricing needs a code that resolves to a single tariff line, and the calculator rejects anything under 6 digits.  | [optional] 
+**Restrictions** | [**List&lt;Restriction&gt;**](Restriction.md) | Every restriction found. **The array is the finding** — there is no separate status field.  An empty array means the sources consulted returned nothing for this product, origin, and destination. It never means \&quot;could not determine\&quot;: an undeterminable request returns an error instead, so a &#x60;200&#x60; is always a determination.  The sources consulted are not enumerated and no timestamp is returned, so an empty array cannot be qualified by scope or date. Callers needing evidence of the check must record the request, the response, and their own receipt time.  Severity is read from each entry&#39;s &#x60;regulation&#x60;. &#x60;prohibited&#x60; blocks the shipment outright; &#x60;restricted&#x60; is a condition the importer can satisfy. &#x60;type&#x60; is the direction of trade (&#x60;import&#x60;/&#x60;export&#x60;), not the severity.  **Entries are ordered most severe first**, so any &#x60;prohibited&#x60; entry precedes every &#x60;restricted&#x60; one and &#x60;restrictions[0]&#x60; is a safe shortcut for the blocking question. Mixed-severity arrays are still common, so a caller that needs the full set of obligations must iterate rather than read only the first entry.  | 
+
+[[Back to Model list]](../../../README.md#documentation-for-models) [[Back to API list]](../../../README.md#documentation-for-api-endpoints) [[Back to README]](../../../README.md)
+

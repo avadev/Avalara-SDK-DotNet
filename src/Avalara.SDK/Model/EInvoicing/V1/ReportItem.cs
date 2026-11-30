@@ -214,7 +214,7 @@ namespace Avalara.SDK.Model.EInvoicing.V1
         /// The total invoice amount covered by this report.
         /// </summary>
         /// <value>The total invoice amount covered by this report.</value>
-        /// <example>210.0</example>
+        /// <example>210</example>
         [DataMember(Name = "taxInvoiceAmount", EmitDefaultValue = true)]
         public decimal? TaxInvoiceAmount { get; set; }
 
@@ -222,7 +222,7 @@ namespace Avalara.SDK.Model.EInvoicing.V1
         /// The total tax amount covered by this report.
         /// </summary>
         /// <value>The total tax amount covered by this report.</value>
-        /// <example>0.0</example>
+        /// <example>0</example>
         [DataMember(Name = "totalTaxAmount", EmitDefaultValue = true)]
         public decimal? TotalTaxAmount { get; set; }
 
